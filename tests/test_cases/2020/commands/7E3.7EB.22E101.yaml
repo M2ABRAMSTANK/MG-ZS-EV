@@ -1,0 +1,6 @@
+# Synthetic decoder example. Vehicle support is unconfirmed.
+command_id: 7E3.7EB.22E101
+test_cases:
+- expected_values:
+    ZSEV_VCU_ODO: 74565
+  response: 7EB0662E101012345

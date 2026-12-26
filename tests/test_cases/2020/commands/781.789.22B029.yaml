@@ -1,0 +1,11 @@
+# Synthetic decoder example. Vehicle support is unconfirmed.
+command_id: 781.789.22B029
+test_cases:
+- expected_values:
+    ZSEV_GEN1_BLOCK06_MAXT: 19.5
+    ZSEV_GEN1_BLOCK06_MAXV: 3.8265
+    ZSEV_GEN1_BLOCK06_MINT: -5.0
+    ZSEV_GEN1_BLOCK06_MINV: 3.8055
+  response: |-
+    789100962B02915EB16
+    78921154677AAAAAAAA

@@ -1,0 +1,6 @@
+# Synthetic decoder example. Vehicle support is unconfirmed.
+command_id: 784.78C.22B003
+test_cases:
+- expected_values:
+    ZSEV_GEN1_EVCC_LIMIT: 16
+  response: 78C0462B00340

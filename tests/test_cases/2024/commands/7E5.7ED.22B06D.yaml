@@ -1,0 +1,13 @@
+# Synthetic decoder example. Vehicle support is unconfirmed.
+command_id: 7E5.7ED.22B06D
+test_cases:
+- expected_values:
+    ZSEV_MK2_BMS_DAY: 30
+    ZSEV_MK2_BMS_HOUR: 18
+    ZSEV_MK2_BMS_MINUTE: 36
+    ZSEV_MK2_BMS_MONTH: 12
+    ZSEV_MK2_BMS_SECOND: 59
+    ZSEV_MK2_BMS_YEAR_CODE: 23
+  response: |-
+    7ED100962B06D170C1E
+    7ED2112243BAAAAAAAA
