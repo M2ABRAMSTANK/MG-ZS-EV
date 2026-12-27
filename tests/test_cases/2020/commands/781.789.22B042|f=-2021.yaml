@@ -1,4 +1,4 @@
-command_id: 781.789.22B042
+command_id: 781.789.22B042|f=-2021
 test_cases:
 - expected_values:
     ZSEV_HBAT_V: 373.5
