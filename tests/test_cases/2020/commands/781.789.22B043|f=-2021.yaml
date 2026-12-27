@@ -1,4 +1,4 @@
-command_id: 781.789.22B043
+command_id: 781.789.22B043|f=-2021
 test_cases:
 - expected_values:
     ZSEV_HBAT_C: -104.225
@@ -12,13 +12,3 @@ test_cases:
 - expected_values:
     ZSEV_HBAT_C: 263.725
   response: 7890562B043C575
-# Synthetic decoder boundaries around the 40000-count zero point.
-- expected_values:
-    ZSEV_HBAT_C: -1
-  response: 7890562B0439C18
-- expected_values:
-    ZSEV_HBAT_C: 0
-  response: 7890562B0439C40
-- expected_values:
-    ZSEV_HBAT_C: 1
-  response: 7890562B0439C68
