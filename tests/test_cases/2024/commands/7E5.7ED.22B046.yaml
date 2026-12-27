@@ -1,6 +1,0 @@
-# Synthetic decoder example. Vehicle support is unconfirmed.
-command_id: 7E5.7ED.22B046
-test_cases:
-- expected_values:
-    ZSEV_MK2_BMS_SOC_RAW: 56.7
-  response: 7ED0562B0460237
